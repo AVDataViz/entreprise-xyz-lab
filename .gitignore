@@ -1,0 +1,10 @@
+# Site généré par MkDocs
+site/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Fichiers système
+.DS_Store
+Thumbs.db
