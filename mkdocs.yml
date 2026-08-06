@@ -1,1 +1,38 @@
-site_name: My Docs
+site_name: Entreprise XYZ | Home Lab
+site_description: Documentation de l'infrastructure informatique
+site_author: AVDataViz
+
+theme:
+  name: material
+
+nav:
+  - Accueil: index.md
+
+  - Architecture:
+      - Vue d'ensemble: architecture/vue-ensemble.md
+      - Réseau: architecture/reseau.md
+      - Machines virtuelles: architecture/machines-virtuelles.md
+
+  - Infrastructure:
+      - Hyperviseur: infrastructure/hyperviseur.md
+      - Windows Server: infrastructure/windows-server.md
+      - Active Directory: infrastructure/active-directory.md
+      - DNS: infrastructure/dns.md
+      - DHCP: infrastructure/dhcp.md
+      - GPO: infrastructure/gpo.md
+      - Windows 11: infrastructure/windows-11.md
+      - Partages réseau: infrastructure/partages-reseau.md
+      - PowerShell: infrastructure/powershell.md
+
+  - Outils:
+      - GLPI: outils/glpi.md
+      - Microsoft 365: outils/microsoft-365.md
+      - Microsoft Entra ID: outils/entra-id.md
+      - Intune: outils/intune.md
+
+  - HelpDesk:
+      - Cas pratiques: helpdesk/cas-pratiques.md
+      - Dépannage: helpdesk/depannage.md
+
+  - Runbooks:
+      - Procédures: runbooks/procedures.md

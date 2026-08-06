@@ -1,17 +1,42 @@
-# Welcome to MkDocs
+# Présentation 
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Ce Home Lab reproduit une infrastructure Microsoft réaliste de PME afin de démontrer des compétences en administration Windows, support HelpDesk et administration systèmes.
 
-## Commands
+---
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+# Architecture cible
 
-## Project layout
+![Architecture cible](assets/images/architecture-cible.png)
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+---
+
+# Technologies
+
+- Windows Server
+- Active Directory
+- DNS
+- DHCP
+- GPO
+- Windows 11
+- PowerShell
+- Microsoft 365
+- Microsoft Entra ID
+- Intune
+- GLPI
+
+---
+
+# État de l'architecture
+
+**Version actuelle : MVP**
+
+- ✅ Documentation MkDocs
+- 🚧 Infrastructure en cours de construction
+- ⏳ Déploiement Active Directory
+- ⏳ Cas pratiques HelpDesk
+
+---
+
+# Documentation
+
+Les différentes rubriques seront enrichies au fur et à mesure de la construction de l'infrastructure.
