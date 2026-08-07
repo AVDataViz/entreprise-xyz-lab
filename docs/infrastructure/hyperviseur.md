@@ -1,19 +1,13 @@
 # Hyperviseur
 
-## Objectif
+## Fonction
 
-L'hyperviseur constitue la base du Home Lab. Il permet d'héberger les différentes machines virtuelles utilisées pour reproduire une infrastructure d'entreprise représentative d'un environnement Help Desk et Administration Systèmes.
+L'hyperviseur assure :
 
----
-
-## Environnement hôte
-
-| Élément | Valeur |
-|---------|--------|
-| Système d'exploitation | Ubuntu 24.04 LTS |
-| Hyperviseur | Oracle VirtualBox |
-| Version | 7.2.14 |
-| Source d'installation | Dépôt officiel Oracle |
+- l'hébergement des machines virtuelles ;
+- l'isolation des environnements de test ;
+- la gestion des ressources matérielles (CPU, mémoire, stockage) ;
+- la virtualisation du réseau du Home Lab.
 
 ---
 
@@ -25,6 +19,16 @@ Oracle VirtualBox a été retenu pour :
 - son utilisation répandue dans les environnements de laboratoire ;
 - sa simplicité de prise en main ;
 - son support des snapshots et de plusieurs modes réseau.
+
+---
+
+## Machines virtuelles hébergées
+
+| Machine | Rôle | État |
+|---------|------|------|
+| SRV-AD01 | Contrôleur de domaine | ⏳ |
+| WIN11-IT01 | Poste administration informatique | ⏳ |
+| WIN11-RH01 | Poste ressources humaines | ⏳ |
 
 ---
 
