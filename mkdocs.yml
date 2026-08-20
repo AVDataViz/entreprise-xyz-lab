@@ -20,7 +20,10 @@ nav:
       - DNS: infrastructure/dns.md
       - DHCP: infrastructure/dhcp.md
       - GPO: infrastructure/gpo.md
-      - Windows 11: infrastructure/windows-11.md
+      - Windows 11:
+          - Vue générale: infrastructure/windows-11/README.md
+          - WIN11-IT01: infrastructure/windows-11/win11-it01.md
+          - WIN11-RH01: infrastructure/windows-11/win11-rh01.md
       - Partages réseau: infrastructure/partages-reseau.md
       - PowerShell: infrastructure/powershell.md
 
