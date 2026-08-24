@@ -59,3 +59,9 @@ Vérifier l'appartenance au domaine :
 ```powershell
 (Get-CimInstance Win32_ComputerSystem) | Select-Object Name,Domain,PartOfDomain
 ```
+## Notes 
+
+OU = unité d'organisation
+CN = nom de l'objet
+DC = composant du domaine
+
